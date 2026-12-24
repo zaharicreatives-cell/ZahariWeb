@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+  <title>Innovation Skills — Zahari Creatives</title>
+  <meta name="description" content="Coding, Robotics, Chess and AI programmes for children & youth — Zahari Creatives.">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .accent-gradient {
+      background: linear-gradient(90deg, #0ea5a4 0%, #2563eb 100%);
+    }
+
+    .hero-blob {
+      position: absolute;
+      inset: -20% -10% auto auto;
+      width: 520px;
+      height: 520px;
+      filter: blur(48px);
+      opacity: .15;
+      transform: rotate(15deg);
+      background: radial-gradient(circle at 30% 30%, #f472b6, transparent 20%), radial-gradient(circle at 70% 70%, #60a5fa, transparent 20%);
+      border-radius: 40% 60% 30% 70% / 50% 30% 70% 50%;
+      z-index: 0;
+    }
+
+    .nav-backdrop {
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- Navigation -->
+  <header class="fixed w-full z-40">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between nav-backdrop">
+
+      <a href="index.html#home" class="flex items-center gap-3">
+        <img src="/white logo.jpeg" alt="Zahari Creatives" class="h-10 w-10 object-contain">
+        <span class="font-semibold text-lg">Zahari Creatives</span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-6 text-sm">
+        <li><a href="index.html#about" class="hover:text-sky-600">About</a></li>
+        <li><a href="index.html#programs" class="hover:text-sky-600">Programs</a></li>
+        <li><a href="index.html#gallery" class="hover:text-sky-600">Gallery</a></li>
+        <li><a href="index.html#involved" class="hover:text-sky-600">Get Involved</a></li>
+        <li><a href="index.html#contact" class="hover:text-sky-600">Contact</a></li>
+      </ul>
+
+      <div class="hidden md:flex gap-3">
+        <a href="index.html#involved"
+           class="px-4 py-2 text-sm rounded-md font-medium border border-sky-600">
+          Partner with us
+        </a>
+
+        <a href="index.html#contact"
+           class="px-4 py-2 text-sm rounded-md font-medium accent-gradient text-white shadow">
+          Join / Enroll
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <div class="md:hidden">
+        <button id="menuBtn" aria-label="Open menu"
+                class="p-2 rounded-md ring-1 ring-gray-200 bg-white">
+          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+    </nav>
+
+    <!-- Mobile nav panel -->
+    <div id="mobileNav" class="hidden md:hidden bg-white shadow-sm">
+      <div class="px-6 py-4 flex flex-col gap-3">
+        <a href="index.html#about">About</a>
+        <a href="index.html#programs">Programs</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#involved">Get Involved</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-6 pt-28 pb-10">
+
+    <!-- Page Heading -->
+    <h1 class="text-3xl font-bold mt-4">Innovation Skills</h1>
+
+    <p class="mt-2 text-gray-600">
+      Technology, logic, and future-ready thinking skills.
+    </p>
+
+    <!-- Innovation Skills Programs -->
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+
+      <!-- Coding -->
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h2 class="font-semibold">Coding</h2>
+
+        <p class="text-sm text-gray-600 mt-2">
+          Programming skills, creativity, and problem-solving development.
+        </p>
+
+        <div class="mt-4 grid grid-cols-2 gap-2">
+          <img src="Image/CodeArduino.PNG"
+               class="h-24 w-full object-cover object-top rounded"
+               alt="Arduino coding">
+
+          <img src="Image/ScratchCode.PNG"
+               class="h-24 w-full object-cover object-top rounded"
+               alt="Scratch programming">
+        </div>
+      </div>
+
+      <!-- Robotics -->
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h2 class="font-semibold">Robotics</h2>
+
+        <p class="text-sm text-gray-600 mt-2">
+          Engineering, automation, and hands-on innovation experiences.
+        </p>
+
+        <div class="mt-4 grid grid-cols-2 gap-2">
+          <img src="Image/P2robot.jpeg"
+               class="h-24 w-full object-cover object-top rounded"
+               alt="Robotics activity">
+
+          <img src="Image/P2robot2.jpeg"
+               class="h-24 w-full object-cover object-top rounded"
+               alt="Robotics learning">
+        </div>
+      </div>
+
+      <!-- Chess -->
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h2 class="font-semibold">Chess</h2>
+
+        <p class="text-sm text-gray-600 mt-2">
+          Strategic thinking, concentration, and decision-making skills.
+        </p>
+
+        <div class="mt-4 grid grid-cols-2 gap-2">
+          <img src="Image/Chess1.jpg"
+               class="h-24 w-full object-cover object-top rounded"
+               alt="Chess activity">
+
+          <img src="Image/Chess2.jpg"
+               class="h-24 w-full object-cover object-top rounded"
+               alt="Chess learning">
+        </div>
+      </div>
+
+      <!-- AI -->
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h2 class="font-semibold">AI</h2>
+
+        <p class="text-sm text-gray-600 mt-2">
+          Artificial intelligence concepts and future technology exploration.
+        </p>
+
+        <div class="mt-4 grid grid-cols-2 gap-2">
+          <img src="Image/AI1.jpeg"
+               class="h-24 w-full object-cover object-top rounded"
+               alt="Artificial intelligence learning">
+
+          <img src="Image/AI2.jpeg"
+               class="h-24 w-full object-cover object-top rounded"
+               alt="AI technology exploration">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Back to Home -->
+    <div class="mt-8">
+      <a href="index.html" class="text-sky-600 hover:text-blue-700">
+        ← Back to Home
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Mobile Navigation Script -->
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+
+    menuBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
